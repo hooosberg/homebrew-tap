@@ -1,6 +1,6 @@
 cask "needlevox" do
-  version "0.5.2"
-  sha256 "5fbee261d729d488435d6917c48ce2dea636bf943ca26449221f9b8bd7bc8d12"
+  version "0.5.3"
+  sha256 "f6ce90d1799e9f17bc05bbf977e3f115e2fa9d92ef14090b7ab3ae27d840f78a"
 
   url "https://needlevox.hooosberg.com/downloads/needlevox/NeedleVox.dmg"
   name "NeedleVox"
