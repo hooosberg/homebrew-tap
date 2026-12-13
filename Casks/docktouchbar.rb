@@ -1,6 +1,6 @@
 cask "docktouchbar" do
-  version "1.32"
-  sha256 "05b090e9b71d33a9bb4bff52350acf94da3d36754815b9f2c28bfbfc230d5b80"
+  version "1.33"
+  sha256 "ffc15b7dd5db45f606a45e5d09ee0e0abfc3cceef78b0e75d56db08b5b6b1f26"
 
   url "https://github.com/hooosberg/DockTouchBar/releases/download/v#{version}/DockTouchBar-#{version}.dmg"
   name "DockTouchBar"
