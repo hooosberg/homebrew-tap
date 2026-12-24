@@ -1,6 +1,6 @@
 cask "tedcub" do
-  version "0.1.45"
-  sha256 "529264bd4effa17c37e455248e4e41310889fe8d6ffd3ac6f86a79e3ff84a1de"
+  version "0.1.46"
+  sha256 "0fe342983c97b8a12ee2be82b923864e02d8368273b4e939e802c9bfbfa44591"
 
   url "https://github.com/hooosberg/tedcub/releases/download/v#{version}/Tedcub-macOS.dmg"
   name "Tedcub"
